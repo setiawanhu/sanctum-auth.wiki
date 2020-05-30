@@ -14,6 +14,32 @@ If the user's login attempt authenticated, the controller will return JSON respo
 
 The method may returns `Model` or `array`
 
+```
+...
+
+return response()->json([
+    'result' => [
+        'message' => 'Login success',
+        'user' => AuthModel::authenticated()->loginInfo()
+    ]
+]);
+
+...
+```
+
 ## Token Authentication
 
 If the user's login attempt authenticated, the controller will `token` JSON field which contains authentication token by calling `HasApiToken::createToken()` method.
+
+```
+...
+
+return response()->json([
+    'result' => [
+        'message' => 'Login success',
+        'token' => $user->createToken('auth-token')->plainTextToken
+    ]
+]);
+
+...
+```
