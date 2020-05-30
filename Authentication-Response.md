@@ -6,7 +6,7 @@ There's 2 types from Laravel Sanctum:
 
 ## SPA Authentication
 
-If the user's login attempt authenticated, the controller will `user` JSON field which contains user login information by calling `HasAuthInfo::loginInfo()` method.
+If the user's login attempt authenticated, the controller will return `user` JSON field which contains user login information by calling `HasAuthInfo::loginInfo()` method.
 
 `HasAuthInfo::loginInfo()` description:
 
