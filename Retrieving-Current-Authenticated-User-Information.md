@@ -1,4 +1,4 @@
-The current authenticated User information retrieved from `accountInfo` scope method which made abstract in `HasAuthInfo` trait. When we implementing AuthModel to our User model, you have freedom to define the user information to be shown.
+The current authenticated User information retrieved from `accountInfo` scope method which made abstract in `HasAuthInfo` trait. When we extending AuthModel abstract class to our User model, you have freedom to define the user information to be shown.
 
 example:
 ```
