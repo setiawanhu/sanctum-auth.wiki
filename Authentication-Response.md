@@ -14,7 +14,7 @@ If the user's login attempt authenticated, the controller will return JSON respo
 
 The method may returns `Model` or `array`
 
-```
+```php
 ...
 
 return response()->json([
@@ -31,7 +31,7 @@ return response()->json([
 
 If the user's login attempt authenticated, the controller will `token` JSON field which contains authentication token by calling `HasApiToken::createToken()` method.
 
-```
+```php
 ...
 
 return response()->json([
